@@ -1,6 +1,5 @@
 process CLADE_SNPS {
-    errorStrategy 'retry'
-    maxRetries 2
+    errorStrategy 'ignore'
     maxForks 6
     tag "$clade"
     publishDir "$params.publishDir/snp-fasta/", mode: 'copy', pattern: '*_snp-only.fas'
